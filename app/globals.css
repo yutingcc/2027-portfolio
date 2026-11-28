@@ -49,8 +49,15 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
   min-height: 4rem;
   font: .875rem/1.4 var(--mono);
 }
-.intro-screen { min-height: 100svh; }
-.site-header { padding-block: clamp(1.25rem, 3vw, 3rem); }
+.intro-screen {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: clamp(1.25rem, 3vw, 3rem);
+  min-height: 100svh;
+  padding-block: clamp(.75rem, 3svh, 2.5rem);
+}
+.site-header { text-align: center; }
 .wordmark {
   display: inline-block;
   font-size: clamp(2.5rem, 7vw, 7rem);
@@ -79,8 +86,10 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
   grid-template-columns: minmax(0, 2fr) repeat(2, minmax(0, 1fr));
   align-content: start;
   gap: clamp(1.5rem, 4vw, 4.5rem);
+  width: min(100%, 64rem);
+  margin-inline: auto;
   border-top: 1px solid var(--line);
-  padding-block: clamp(1.5rem, 5svh, 4.5rem);
+  padding-block-start: clamp(1.25rem, 3svh, 3rem);
 }
 .profile h1, .profile h2, .gallery h2 { font: 700 .9375rem/1.4 var(--mono); }
 .profile p { max-width: 59ch; margin-top: 1rem; }
@@ -112,7 +121,6 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
   .profile {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1.25rem;
-    padding-block: 1.25rem .75rem;
   }
   .profile .bio { grid-column: 1 / -1; }
   .study-grid { grid-template-columns: 1fr; gap: 2rem; }
