@@ -4,20 +4,22 @@ import { projects } from "./projects";
 export default function Home() {
   return (
     <article className="frame">
-      <section className="series-notes" id="about" aria-labelledby="about-title">
+      <section className="profile" id="about" aria-labelledby="about-title">
         <div>
-          <h1 id="about-title">About the series</h1>
-          <p className="intro">Three visual experiments in how light changes the way we see a material.</p>
-          <p>Metal, plaster, and glass respond to light in different ways. Each study isolates one of those responses, from the reflected edges of a chrome object to the shifting blues of layered acrylic.</p>
+          <h1 id="about-title">About me</h1>
+          <p className="intro">I’m Cao Yuting, a graphic designer interested in how typography, imagery, and layout work together.</p>
+          <p>I enjoy developing visual identities and editorial layouts, from early sketches to the details that tie a design together. My personal projects explore how color, texture, and composition can change the mood of an image.</p>
         </div>
-        <nav aria-label="Study index">
-          <h2>Index</h2>
-          <ul>
-            {projects.map((project) => (
-              <li key={project.slug}><a href={`#${project.slug}`}>{project.title}</a></li>
-            ))}
+        <section aria-labelledby="skills-title">
+          <h2 id="skills-title">Skills</h2>
+          <ul role="list">
+            <li>Typography</li>
+            <li>Visual identity</li>
+            <li>Editorial layout</li>
+            <li>Art direction</li>
+            <li>Print and digital design</li>
           </ul>
-        </nav>
+        </section>
       </section>
 
       <section className="gallery" id="work" aria-labelledby="gallery-title">
