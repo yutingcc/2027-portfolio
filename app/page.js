@@ -12,8 +12,8 @@ export default function Home() {
         <section className="profile" id="about" aria-labelledby="about-title">
           <div className="bio">
             <h1 id="about-title">About me</h1>
-            <p className="intro">I’m Cao Yuting, a graphic designer interested in how typography, imagery, and layout work together.</p>
-            <p>I enjoy developing visual identities and editorial layouts, from early sketches to the details that tie a design together. My personal projects explore how color, texture, and composition can change the mood of an image.</p>
+            <p className="intro">I am a dedicated and motivated designer, fan of lifelong learning, critical design thinker, implementer and finisher.</p>
+            <p>High level of professionalism and passion for doing great work. Always try to make difficult things easy, and easy things fun. I have a passion for every new things: new technologies, new design trends, new techniques, and especially new ideas.</p>
           </div>
           <section aria-labelledby="skills-title">
             <h2 id="skills-title">Skills</h2>
@@ -30,11 +30,15 @@ export default function Home() {
             <dl className="contact-details">
               <div>
                 <dt>Email</dt>
-                <dd>you@example.com</dd>
+                <dd><a href="mailto:yc518688@gmail.com">yc518688@gmail.com</a></dd>
               </div>
               <div>
-                <dt>Behance</dt>
-                <dd>@yourhandle</dd>
+                <dt>Mobile</dt>
+                <dd><a href="tel:+64284597358">+64 284597358</a></dd>
+              </div>
+              <div>
+                <dt>LinkedIn</dt>
+                <dd><a href="https://www.linkedin.com/in/yuting-cao-545196298/" aria-label="Yuting Cao on LinkedIn">Yuting Cao</a></dd>
               </div>
             </dl>
           </section>
