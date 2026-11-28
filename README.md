@@ -1,6 +1,6 @@
-# Cao Yuting — Visual Portfolio
+# Material Studies — Cao Yuting
 
-An editorial portfolio built with the Next.js App Router. It includes a responsive homepage, four project detail pages, and a 404 page.
+A single-page portfolio built with the Next.js App Router. Its layout is inspired by the Satto Studio template listing for Orchard Studio.
 
 ## Run locally
 
@@ -11,12 +11,8 @@ npm ci
 npm run dev
 ```
 
-Open [localhost:3000](http://localhost:3000). Run `npm run build` to generate the static site in `out/`.
+Open [localhost:3000](http://localhost:3000). Run `npm run build` to export the site to `out/`.
 
-## Update the portfolio
+## Edit the page
 
-- Edit project titles, descriptions, artwork paths, and alt text in `app/projects.js`.
-- Update the homepage introduction and about copy in `app/page.js`.
-- Add or replace portfolio artwork in `public/images/`.
-
-The four included projects and their artwork are illustrative concept studies.
+The page and its introduction live in `app/page.js`. Edit the four sample projects and their captions in `app/projects.js`, and replace their artwork in `public/images/`.
