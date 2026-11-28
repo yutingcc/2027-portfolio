@@ -2,7 +2,7 @@ import "./globals.css";
 
 export const metadata = {
   title: "Cao Yuting — Graphic Design Portfolio",
-  description: "Cao Yuting’s personal design portfolio, with selected visual studies.",
+  description: "Cao Yuting’s personal design portfolio, with selected projects.",
 };
 
 export default function RootLayout({ children }) {
@@ -14,7 +14,7 @@ export default function RootLayout({ children }) {
           <a href="/" className="wordmark">Cao Yuting</a>
           <nav aria-label="Page navigation">
             <a href="/#about">About</a>
-            <a href="/#work">Studies</a>
+            <a href="/#work">Portfolio</a>
           </nav>
         </header>
         <main id="main">{children}</main>

@@ -36,7 +36,7 @@ export default function Home() {
       </section>
 
       <section className="gallery" id="work" aria-labelledby="gallery-title">
-        <h2 id="gallery-title" className="gallery-heading">Studies</h2>
+        <h2 id="gallery-title" className="gallery-heading">Portfolio</h2>
         <div className="study-grid">
           {projects.map((study) => (
             <figure className="study" id={study.slug} key={study.slug}>
