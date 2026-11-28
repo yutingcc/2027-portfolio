@@ -6,7 +6,7 @@ export default function Home() {
 
   return (
     <article className="frame showcase">
-      <h1>Material<span> Studies</span></h1>
+      <h1>Material Studies</h1>
       <div className="overview">
         <div className="overview-info">
           <dl className="facts">
