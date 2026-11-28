@@ -45,18 +45,20 @@ export default function Home() {
         <h2 id="gallery-title" className="gallery-heading">Portfolio</h2>
         <div className="study-grid">
           {projects.map((study) => (
-            <figure className="study" id={study.slug} key={study.slug}>
-              <div className="study-image">
-                <Image src={study.image} alt={study.alt} fill />
-              </div>
-              <figcaption>
-                <div className="study-title">
-                  <h3>{study.title}</h3>
-                  <span>{study.discipline}</span>
+            <a className="study" href={`/work/${study.slug}/`} aria-labelledby={`${study.slug}-title`} key={study.slug}>
+              <figure id={study.slug}>
+                <div className="study-image">
+                  <Image src={study.image} alt={study.alt} fill />
                 </div>
-                <p>{study.caption} {study.detail}</p>
-              </figcaption>
-            </figure>
+                <figcaption>
+                  <div className="study-title">
+                    <h3 id={`${study.slug}-title`}>{study.title}</h3>
+                    <span>{study.discipline}</span>
+                  </div>
+                  <p>{study.caption}</p>
+                </figcaption>
+              </figure>
+            </a>
           ))}
         </div>
       </section>

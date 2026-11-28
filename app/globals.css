@@ -108,11 +108,50 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
   padding-block: 1rem;
 }
 .study-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1rem; }
+.study { display: block; text-decoration: none; }
+.study:is(:hover, :focus-visible) h3 { text-decoration: underline; text-underline-offset: .2em; }
 .study-image { position: relative; aspect-ratio: 3 / 2; background: #ededed; overflow: hidden; }
 .study figcaption { padding-top: .8rem; }
 .study-title h3 { font-size: 1.25rem; font-weight: 650; letter-spacing: -.035em; }
 .study-title span { color: var(--muted); font: .875rem/1.4 var(--mono); }
 .study figcaption p { margin-top: .4rem; color: var(--muted); }
+.project-detail { padding-block: clamp(2rem, 5vw, 6rem); }
+.project-back, .project-heading p, .project-overview h2 { font: .9375rem/1.4 var(--mono); }
+.project-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .75rem 2rem;
+  max-width: 66rem;
+  margin-block: clamp(2rem, 5vw, 5rem) 1.5rem;
+}
+.project-heading h1 {
+  font-size: clamp(3rem, 8vw, 8rem);
+  font-weight: 800;
+  line-height: .95;
+  letter-spacing: -.065em;
+}
+.project-heading p { color: var(--muted); }
+.project-artwork { max-width: 66rem; }
+.project-overview {
+  display: grid;
+  grid-template-columns: minmax(7rem, 1fr) minmax(0, 3fr);
+  gap: 1rem 2rem;
+  max-width: 66rem;
+  margin-top: clamp(2rem, 5vw, 5rem);
+  border-top: 1px solid var(--line);
+  padding-top: 1.25rem;
+}
+.project-overview p { max-width: 62ch; color: var(--muted); }
+.project-overview .project-summary {
+  margin-bottom: 1rem;
+  color: var(--ink);
+  font-size: clamp(1.375rem, 2.5vw, 2.125rem);
+  font-weight: 550;
+  line-height: 1.2;
+  letter-spacing: -.035em;
+}
 .site-footer { border-top: 1px solid var(--line); }
 .missing { min-height: 60vh; display: grid; gap: .75rem; align-content: center; }
 
@@ -123,6 +162,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
   }
   .profile .bio { grid-column: 1 / -1; }
   .study-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .project-overview { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
