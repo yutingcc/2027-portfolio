@@ -3,7 +3,6 @@ import { caseStudyMedia } from "./case-study-media.js";
 const entries = [
   {
     slug: "news-web",
-    category: "ui-ux",
     title: "Kiwi Insight News Website",
     discipline: "UI/UX design",
     alt: "Kiwi Insight news homepage on a laptop, with article cards and a breaking news column",
@@ -13,7 +12,6 @@ const entries = [
   },
   {
     slug: "aai",
-    category: "ui-ux",
     title: "Aurora Australis Website",
     discipline: "Web design & development",
     alt: "Aurora Australis interior design website featuring a dark kitchen with timber and metal finishes",
@@ -24,7 +22,6 @@ const entries = [
   },
   {
     slug: "dunhuang-web",
-    category: "ui-ux",
     title: "Dunhuang Cultural Applet",
     discipline: "Interactive design",
     alt: "Dunhuang cultural applet shown on a laptop, featuring a mural figure playing a string instrument",
@@ -35,7 +32,6 @@ const entries = [
   },
   {
     slug: "penguin-web",
-    category: "service",
     title: "East by West Ferry Service Design",
     discipline: "Service & experience design",
     alt: "Illustrated East by West ferry with a penguin in the foreground",
@@ -45,7 +41,6 @@ const entries = [
   },
   {
     slug: "carnnect",
-    category: "service",
     title: "Carnnect",
     discipline: "Product design",
     alt: "Carnnect wordmark above repeating illustrated cars in green, blue, pink, and grey",
@@ -55,7 +50,6 @@ const entries = [
   },
   {
     slug: "library",
-    category: "service",
     title: "Wellington City Library Service Design",
     discipline: "Service & experience design",
     alt: "CollaHub wordmark over a sunlit library interior",
@@ -65,7 +59,6 @@ const entries = [
   },
   {
     slug: "music",
-    category: "brand",
     title: "A Turbulent World",
     discipline: "Season branding",
     alt: "A yellow crescent inside a textured blue-and-black eye-shaped graphic",
@@ -78,7 +71,6 @@ const entries = [
   },
   {
     slug: "cookie",
-    category: "brand",
     title: "Daisy Chain Biscuit Branding",
     discipline: "Branding & packaging",
     alt: "Daisy Chain biscuit boxes with colourful fruit illustrations on a warm studio backdrop",
@@ -88,7 +80,6 @@ const entries = [
   },
   {
     slug: "screen",
-    category: "graphic",
     title: "The Water Sprinkling Festival",
     discipline: "Graphic & motion design",
     alt: "Festival artwork with floating lanterns, a peacock, and splashing water",
@@ -98,7 +89,6 @@ const entries = [
   },
   {
     slug: "brochure",
-    category: "graphic",
     title: "Wuzhen Brochure Design",
     discipline: "Illustration & editorial design",
     alt: "Boats in Wuzhen brochure cover with colourful illustrations of buildings and waterways",
@@ -108,7 +98,6 @@ const entries = [
   },
   {
     slug: "archi",
-    category: "graphic",
     title: "Peaceful in the Flux",
     discipline: "Graphic & motion design",
     alt: "Architectural collage of the Centre Pompidou-Metz against a dark sky",

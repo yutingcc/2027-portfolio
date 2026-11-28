@@ -2,28 +2,14 @@ import { designProjects } from "./design-projects.js";
 import { videoProjects } from "./video-projects.js";
 import { zealandia } from "./zealandia.js";
 
-const originalProjects = [
-  { ...zealandia, category: "brand" },
+export const portfolioProjects = [
+  zealandia,
   ...designProjects,
-  ...videoProjects.map((project) => ({ ...project, category: "video" })),
+  ...videoProjects,
 ];
-
-const categories = [
-  { id: "ui-ux", title: "UI/UX Design" },
-  { id: "service", title: "Service & Experience Design" },
-  { id: "brand", title: "Brand Design" },
-  { id: "graphic", title: "Graphic & Motion Design" },
-  { id: "video", title: "Animation & Video" },
-];
-
-export const projectGroups = categories.map(({ id, title }) => ({
-  id,
-  title,
-  projects: originalProjects.filter((project) => project.category === id),
-}));
 
 export const projects = [
-  ...originalProjects,
+  ...portfolioProjects,
   {
     slug: "still-form",
     title: "Still Form",

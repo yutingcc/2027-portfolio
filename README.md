@@ -15,6 +15,6 @@ Open [localhost:3000](http://localhost:3000). Run `npm run build` to export the 
 
 ## Edit the page
 
-The homepage and its introduction live in `app/page.js`. The gallery groups are defined in `app/projects.js`. Edit the design case studies in `app/design-projects.js` and `app/case-study-media.js`, and the motion work in `app/video-projects.js`. Each project needs a unique URL slug. The shared template in `app/work/[slug]/page.js` generates a detail page for every project during the build.
+The homepage and its introduction live in `app/page.js`. The gallery order is defined in `app/projects.js`. Edit the design case studies in `app/design-projects.js` and `app/case-study-media.js`, and the motion work in `app/video-projects.js`. Each project needs a unique URL slug. The shared template in `app/work/[slug]/page.js` generates a detail page for every project during the build.
 
 The Zealandia case study is defined in `app/zealandia.js`. Its proposal images are stored in `public/images/zealandia/`, and its two motion clips use the original Vimeo players.
