@@ -12,6 +12,7 @@ export default function RootLayout({ children }) {
         <a href="#main" className="skip-link">Skip to content</a>
         <header className="site-header frame">
           <a href="/" className="wordmark">Cao Yuting</a>
+          <p className="portfolio-subtitle">Portfolio</p>
         </header>
         <main id="main">{children}</main>
         <footer className="site-footer frame">
