@@ -6,7 +6,6 @@ export default function Home() {
 
   return (
     <article className="frame showcase">
-      <h1>Material Studies</h1>
       <div className="overview">
         <div className="overview-info">
           <dl className="facts">
@@ -32,7 +31,7 @@ export default function Home() {
 
       <section className="series-notes" id="about" aria-labelledby="about-title">
         <div>
-          <h2 id="about-title">About the series</h2>
+          <h1 id="about-title">About the series</h1>
           <p className="intro">Four visual experiments in how light changes the way we see a material.</p>
           <p>Metal, plaster, and glass respond to light in different ways. Each study isolates one of those responses, from the reflected edges of a chrome object to the shifting blues of layered acrylic.</p>
           <p>{featured.caption} {featured.detail}</p>
