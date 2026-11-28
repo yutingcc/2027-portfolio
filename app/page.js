@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { projects } from "./projects";
+import { projectGroups } from "./projects";
 
 export default function Home() {
   return (
@@ -43,24 +43,34 @@ export default function Home() {
 
       <section className="gallery" id="work" aria-labelledby="gallery-title">
         <h2 id="gallery-title" className="gallery-heading">Portfolio</h2>
-        <div className="study-grid">
-          {projects.map((study) => (
-            <a className="study" href={`/work/${study.slug}/`} aria-labelledby={`${study.slug}-title`} key={study.slug}>
-              <figure id={study.slug}>
-                <div className="study-image">
-                  <Image src={study.image} alt={study.alt} fill style={study.thumbnailFit ? { objectFit: study.thumbnailFit } : undefined} />
-                </div>
-                <figcaption>
-                  <div className="study-title">
-                    <h3 id={`${study.slug}-title`}>{study.title}</h3>
-                    <span>{study.discipline}</span>
-                  </div>
-                  <p>{study.caption}</p>
-                </figcaption>
-              </figure>
-            </a>
-          ))}
-        </div>
+        <nav className="portfolio-categories" aria-label="Portfolio categories">
+          {projectGroups.map(({ id, title }) => <a href={`#${id}`} key={id}>{title}</a>)}
+        </nav>
+        {projectGroups.map(({ id, title, projects }) => (
+          <section className="portfolio-group" id={id} aria-labelledby={`${id}-title`} key={id}>
+            <h3 id={`${id}-title`}>{title}</h3>
+            <div className="study-grid">
+              {projects.map((study) => (
+                <a className="study" href={`/work/${study.slug}/`} aria-labelledby={`${study.slug}-title`} key={study.slug}>
+                  <figure id={study.slug}>
+                    {study.image && (
+                      <div className="study-image">
+                        <Image src={study.image} alt={study.alt} fill style={study.thumbnailFit ? { objectFit: study.thumbnailFit } : undefined} />
+                      </div>
+                    )}
+                    <figcaption>
+                      <div className="study-title">
+                        <h4 id={`${study.slug}-title`}>{study.title}</h4>
+                        <span>{study.discipline}</span>
+                      </div>
+                      {study.caption && <p>{study.caption}</p>}
+                    </figcaption>
+                  </figure>
+                </a>
+              ))}
+            </div>
+          </section>
+        ))}
       </section>
     </article>
   );
