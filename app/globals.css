@@ -57,7 +57,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
   min-height: 100svh;
   padding-block: clamp(.75rem, 3svh, 2.5rem);
 }
-.site-header { text-align: center; }
+.site-header { text-align: left; }
 .wordmark {
   display: inline-block;
   font-size: clamp(2.5rem, 7vw, 7rem);
