@@ -41,7 +41,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 }
 .skip-link:focus { transform: none; }
 
-.site-header, .site-footer {
+.site-footer {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -49,10 +49,15 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
   min-height: 4rem;
   font: .875rem/1.4 var(--mono);
 }
-.site-header nav { display: flex; gap: clamp(1rem, 3vw, 2.5rem); }
-.site-header a { text-decoration: none; }
-.site-header nav a:hover { text-decoration: underline; }
-.wordmark { font-weight: 700; }
+.site-header { padding-block: clamp(1.25rem, 3vw, 3rem); }
+.wordmark {
+  display: inline-block;
+  font-size: clamp(2.5rem, 7vw, 7rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -.06em;
+  text-decoration: none;
+}
 .study-image img { object-fit: cover; }
 .study-title {
   display: flex;
