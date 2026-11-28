@@ -1,4 +1,7 @@
+import { zealandia } from "./zealandia.js";
+
 export const projects = [
+  zealandia,
   {
     slug: "still-form",
     title: "Still Form",

@@ -16,3 +16,5 @@ Open [localhost:3000](http://localhost:3000). Run `npm run build` to export the 
 ## Edit the page
 
 The homepage and its introduction live in `app/page.js`. Edit project content in `app/projects.js` and replace artwork in `public/images/`. Each project needs a unique URL slug. The shared template in `app/work/[slug]/page.js` generates a detail page for every project during the build.
+
+The Zealandia case study is defined in `app/zealandia.js`. Its proposal images are stored in `public/images/zealandia/`, and its two motion clips use the original Vimeo players.

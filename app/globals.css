@@ -152,6 +152,19 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
   line-height: 1.2;
   letter-spacing: -.035em;
 }
+.project-overview .project-tools { margin-top: 1rem; font: .875rem/1.55 var(--mono); }
+.project-media {
+  display: grid;
+  gap: 1rem;
+  max-width: 66rem;
+  margin-top: clamp(2rem, 5vw, 5rem);
+  border-top: 1px solid var(--line);
+  padding-top: 1.25rem;
+}
+.project-media h2 { font: 700 .9375rem/1.4 var(--mono); }
+.project-slide, .project-video { display: block; width: 100%; background: #ededed; }
+.project-slide { height: auto; }
+.project-video { aspect-ratio: 16 / 9; border: 0; }
 .site-footer { border-top: 1px solid var(--line); }
 .missing { min-height: 60vh; display: grid; gap: .75rem; align-content: center; }
 
