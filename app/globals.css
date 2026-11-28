@@ -87,7 +87,6 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
   align-content: start;
   gap: clamp(1.5rem, 4vw, 4.5rem);
   width: min(100%, 64rem);
-  margin-inline: auto;
   border-top: 1px solid var(--line);
   padding-block-start: clamp(1.25rem, 3svh, 3rem);
 }
