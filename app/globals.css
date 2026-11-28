@@ -63,8 +63,8 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 }
 .profile {
   display: grid;
-  grid-template-columns: minmax(0, 2fr) minmax(14rem, 1fr);
-  gap: clamp(1.5rem, 5vw, 6rem);
+  grid-template-columns: minmax(0, 2fr) repeat(2, minmax(0, 1fr));
+  gap: clamp(1.5rem, 4vw, 4.5rem);
   margin-block-end: clamp(3rem, 7vw, 8rem);
   border-top: 1px solid var(--line);
   padding-top: 1.1rem;
@@ -73,11 +73,14 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .profile p { max-width: 59ch; margin-top: 1rem; }
 .profile .intro { font-size: clamp(1.35rem, 2.5vw, 2.25rem); font-weight: 550; letter-spacing: -.035em; line-height: 1.15; }
 .profile ul { list-style: none; padding: 0; margin: .65rem 0 0; }
-.profile li {
+.profile li, .contact-details div {
   border-bottom: 1px solid var(--line);
   padding: .5rem 0;
   font: .875rem/1.4 var(--mono);
 }
+.contact-details { margin: .65rem 0 0; }
+.contact-details dt { color: var(--muted); }
+.contact-details dd { margin: .2rem 0 0; overflow-wrap: anywhere; }
 .gallery { margin-bottom: clamp(3rem, 7vw, 8rem); }
 .gallery-heading {
   border-top: 1px solid var(--line);

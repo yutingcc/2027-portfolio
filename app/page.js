@@ -20,6 +20,19 @@ export default function Home() {
             <li>Print and digital design</li>
           </ul>
         </section>
+        <section aria-labelledby="contact-title">
+          <h2 id="contact-title">Contact</h2>
+          <dl className="contact-details">
+            <div>
+              <dt>Email</dt>
+              <dd>you@example.com</dd>
+            </div>
+            <div>
+              <dt>Behance</dt>
+              <dd>@yourhandle</dd>
+            </div>
+          </dl>
+        </section>
       </section>
 
       <section className="gallery" id="work" aria-labelledby="gallery-title">
