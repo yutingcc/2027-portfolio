@@ -15,4 +15,4 @@ Open [localhost:3000](http://localhost:3000). Run `npm run build` to export the 
 
 ## Edit the page
 
-The page and its introduction live in `app/page.js`. Edit the four sample projects and their captions in `app/projects.js`, and replace their artwork in `public/images/`.
+The page and its introduction live in `app/page.js`. Edit the three sample projects and their captions in `app/projects.js`, and replace their artwork in `public/images/`.

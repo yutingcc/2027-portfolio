@@ -2,7 +2,7 @@ import "./globals.css";
 
 export const metadata = {
   title: "Material Studies — Cao Yuting",
-  description: "Four visual experiments in form, surface, light, and color.",
+  description: "Three visual experiments in form, surface, light, and color.",
 };
 
 export default function RootLayout({ children }) {

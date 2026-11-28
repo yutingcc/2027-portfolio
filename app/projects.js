@@ -1,14 +1,5 @@
 export const projects = [
   {
-    slug: "soft-tension",
-    title: "Soft Tension",
-    discipline: "Art direction / 3D study",
-    image: "/images/soft-tension.jpg",
-    alt: "A vermilion ribbon sculpture suspended against an orange backdrop",
-    caption: "A study in weight, motion, and the point where a rigid material begins to feel fluid.",
-    detail: "One continuous form folds back on itself, changing character with each turn. A narrow palette makes the edges, highlights, and cast shadows do the work.",
-  },
-  {
     slug: "still-form",
     title: "Still Form",
     discipline: "Image-making",
