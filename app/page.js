@@ -57,10 +57,7 @@ export default function Home() {
                   <Image src={study.image} alt={study.alt} fill style={study.thumbnailFit ? { objectFit: study.thumbnailFit } : undefined} />
                 </div>
                 <figcaption>
-                  <div className="study-title">
-                    <h3 id={`${study.slug}-title`}>{study.title}</h3>
-                    <span>{study.discipline}</span>
-                  </div>
+                  <h3 id={`${study.slug}-title`}>{study.title}</h3>
                   {study.caption && <p>{study.caption}</p>}
                 </figcaption>
               </figure>

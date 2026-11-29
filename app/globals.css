@@ -74,13 +74,6 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
   letter-spacing: -.035em;
 }
 .study-image img { object-fit: cover; }
-.study-title {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: .25rem 1rem;
-}
 .profile {
   display: grid;
   grid-template-columns: minmax(0, 2fr) repeat(2, minmax(0, 1fr));
@@ -112,8 +105,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .study:is(:hover, :focus-visible) h3 { text-decoration: underline; text-underline-offset: .2em; }
 .study-image { position: relative; aspect-ratio: 3 / 2; background: #ededed; overflow: hidden; }
 .study figcaption { padding-top: .8rem; }
-.study-title h3 { font-size: 1.25rem; font-weight: 650; letter-spacing: -.035em; }
-.study-title span { color: var(--muted); font: .875rem/1.4 var(--mono); }
+.study figcaption h3 { font-size: 1.25rem; font-weight: 650; letter-spacing: -.035em; }
 .study figcaption p { margin-top: .4rem; color: var(--muted); }
 .project-detail { padding-block: clamp(2rem, 5vw, 6rem); }
 .project-back, .project-heading p, .project-overview h2 { font: .9375rem/1.4 var(--mono); }
