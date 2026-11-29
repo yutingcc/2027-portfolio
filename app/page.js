@@ -23,6 +23,8 @@ export default function Home() {
               <li>Editorial layout</li>
               <li>Art direction</li>
               <li>Print and digital design</li>
+              <li>Video editing</li>
+              <li>Motion graphic design</li>
             </ul>
           </section>
           <section aria-labelledby="contact-title">
