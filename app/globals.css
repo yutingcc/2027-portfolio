@@ -107,7 +107,10 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .study figcaption { padding-top: .8rem; }
 .study figcaption h3 { font-size: 1.25rem; font-weight: 650; letter-spacing: -.035em; }
 .study figcaption p { margin-top: .4rem; color: var(--muted); }
-.project-detail { padding-block: clamp(2rem, 5vw, 6rem); }
+.project-detail {
+  width: min(100%, calc(66rem + 2 * var(--gutter)));
+  padding-block: clamp(2rem, 5vw, 6rem);
+}
 .project-back, .project-heading p, .project-overview h2 { font: .9375rem/1.4 var(--mono); }
 .project-heading {
   display: flex;
@@ -115,7 +118,6 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
   align-items: baseline;
   justify-content: space-between;
   gap: .75rem 2rem;
-  max-width: 66rem;
   margin-block: clamp(2rem, 5vw, 5rem) 1.5rem;
 }
 .project-heading h1 {
@@ -125,12 +127,10 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
   letter-spacing: -.065em;
 }
 .project-heading p { color: var(--muted); }
-.project-artwork { max-width: 66rem; }
 .project-overview {
   display: grid;
   grid-template-columns: minmax(7rem, 1fr) minmax(0, 3fr);
   gap: 1rem 2rem;
-  max-width: 66rem;
   margin-top: clamp(2rem, 5vw, 5rem);
   border-top: 1px solid var(--line);
   padding-top: 1.25rem;
@@ -150,7 +150,6 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .project-media {
   display: grid;
   gap: 1rem;
-  max-width: 66rem;
   margin-top: clamp(2rem, 5vw, 5rem);
   border-top: 1px solid var(--line);
   padding-top: 1.25rem;
