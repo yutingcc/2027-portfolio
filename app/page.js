@@ -18,13 +18,13 @@ export default function Home() {
           <section aria-labelledby="skills-title">
             <h2 id="skills-title">Skills</h2>
             <ul role="list">
-              <li>Typography</li>
               <li>Visual identity</li>
               <li>Editorial layout</li>
               <li>Art direction</li>
               <li>Print and digital design</li>
               <li>Video editing</li>
               <li>Motion graphic design</li>
+              <li>Web design &amp; development</li>
             </ul>
           </section>
           <section aria-labelledby="contact-title">
