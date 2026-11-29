@@ -16,14 +16,12 @@ const hero = productRender("range", "Complete OXYENERGY range with the Core Nutr
 
 export const oxyenergy = {
   slug: "oxyenergy",
-  title: "OXYENERGY",
+  title: "OXYENERGY Packaging & Product Brochure Design",
   discipline: "Packaging & editorial design",
   image: hero.src,
   alt: hero.alt,
   artworkRatio: "2300 / 1145",
   thumbnailFit: "contain",
-  overviewTitle: "OXYENERGY Premium Men’s Supplements — Packaging & Product Brochure Design",
-  caption: "Packaging and an English-language product brochure for OXYENERGY’s premium men’s nutrition range.",
   detail: "The brochure introduces the Men’s Day & Night Nutrition Packs, five Premium Core Nutrition products, and the ELITE Sports Nutrition Kit. I designed the packaging and brochure and worked with a rendering colleague to create the product visuals.",
   tools: ["Photoshop", "Illustrator", "InDesign"],
   sections: [

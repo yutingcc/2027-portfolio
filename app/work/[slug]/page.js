@@ -15,7 +15,7 @@ export async function generateMetadata({ params }) {
 
   return {
     title: `${project.title} — Cao Yuting`,
-    description: project.caption,
+    description: project.caption ?? [project.detail].flat()[0],
   };
 }
 
@@ -85,11 +85,11 @@ export default async function ProjectPage({ params }) {
         <Image src={project.image} alt={project.alt} fill loading="eager" fetchPriority="high" />
       </div>
 
-      {project.caption && (
-        <section className={project.overviewTitle ? "project-overview project-overview-titled" : "project-overview"} aria-labelledby="project-overview-title">
-          <h2 id="project-overview-title">{project.overviewTitle ?? "Overview"}</h2>
+      {(project.caption || project.detail) && (
+        <section className="project-overview" aria-labelledby="project-overview-title">
+          <h2 id="project-overview-title">Overview</h2>
           <div>
-            <p className="project-summary">{project.caption}</p>
+            {project.caption && <p className="project-summary">{project.caption}</p>}
             {[project.detail].flat().filter(Boolean).map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
             {project.tools && <p className="project-tools">Tools · {project.tools.join(", ")}</p>}
             {project.links && (
