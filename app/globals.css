@@ -163,6 +163,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 }
 .project-brochure .project-media-row { gap: .375rem; }
 .project-interface .project-media-row { gap: clamp(.375rem, 1.3vw, 1rem); }
+.project-interface .project-media-row:last-child { margin-top: .75rem; }
 .project-brochure .project-media-row > a { display: block; min-width: 0; }
 .project-brochure .project-media-row > a:only-child {
   width: calc((100% - .375rem) / 2);
