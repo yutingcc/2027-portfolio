@@ -83,7 +83,6 @@ export const zealandia = {
         slide(42, "Visitor exit board with a thank-you message and green forest graphics"),
         { type: "video", title: "Zealandia visitor board animation", src: "https://player.vimeo.com/video/1004811180" },
         slide(43, "Exit board artwork with a thank-you message for visitors"),
-        slide(44, "Reference list from the original rebranding proposal"),
       ],
     },
   ],
