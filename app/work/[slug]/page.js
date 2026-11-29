@@ -87,7 +87,7 @@ export default async function ProjectPage({ params }) {
 
       {project.caption && (
         <section className={project.overviewTitle ? "project-overview project-overview-titled" : "project-overview"} aria-labelledby="project-overview-title">
-          <h2 id="project-overview-title" lang={project.overviewLanguage}>{project.overviewTitle ?? "Overview"}</h2>
+          <h2 id="project-overview-title">{project.overviewTitle ?? "Overview"}</h2>
           <div>
             <p className="project-summary">{project.caption}</p>
             {[project.detail].flat().filter(Boolean).map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
