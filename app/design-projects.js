@@ -24,7 +24,8 @@ const entries = [
     slug: "dunhuang-web",
     title: "Dunhuang Cultural Applet",
     discipline: "Interactive design",
-    alt: "Dunhuang cultural applet shown on a laptop, featuring a mural figure playing a string instrument",
+    image: "/images/work/dunhuang-web/cover-flute.webp",
+    alt: "Dunhuang Cultural Applet’s Flute screen, with an illustrated musician against a mural",
     caption: "An interactive way to explore the Mogao Caves at Dunhuang from anywhere.",
     detail: "We built a web applet that guides visitors through the World Heritage site’s imagery and cultural material in layers. Interactive illustrations let visitors look closely at objects such as the instruments depicted in the murals.",
     tools: ["Figma", "After Effects", "Photoshop", "Next.js"],
@@ -82,7 +83,7 @@ const entries = [
 
 export const designProjects = entries.map((project) => ({
   ...project,
-  image: `/images/work/${project.slug}/cover.webp`,
+  image: project.image ?? `/images/work/${project.slug}/cover.webp`,
   artworkRatio: caseStudyMedia[project.slug].coverRatio,
   sections: caseStudyMedia[project.slug].sections,
 }));

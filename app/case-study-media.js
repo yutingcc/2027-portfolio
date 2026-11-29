@@ -79,7 +79,7 @@ export const caseStudyMedia = {
     ],
   },
   "dunhuang-web": {
-    coverRatio: "1059 / 641",
+    coverRatio: "2200 / 1392",
     sections: [
       {
         title: "Applet walkthrough and screens",
@@ -193,20 +193,31 @@ export const caseStudyMedia = {
       },
       {
         title: "Mobile website",
-        items: [
-          embed("https://player.vimeo.com/video/1005000770", "A Turbulent World mobile website walkthrough"),
-          image("/images/work/music/asset-14.webp", 632, 1260, "Mobile homepage and trailer preview"),
-          image("/images/work/music/asset-15.webp", 637, 1260, "Mobile page introducing Warren Maxwell"),
-          image("/images/work/music/asset-16.webp", 636, 1265, "Seasonal plays listing on a phone"),
-          image("/images/work/music/asset-17.webp", 634, 1264, "Mobile performance information and ticket selection"),
-          image("/images/work/music/asset-18.webp", 633, 1264, "Red Moon performance page"),
-          image("/images/work/music/asset-19.webp", 634, 1268, "Mobile ticket option and purchase screens"),
-          image("/images/work/music/asset-20.webp", 633, 1259, "Another view of the ticketing flow"),
-          image("/images/work/music/asset-21.webp", 637, 1266, "Wipe the Slate Clean performance page"),
-          image("/images/work/music/asset-22.webp", 638, 1269, "A Feathered Dream performance page"),
-          image("/images/work/music/asset-23.webp", 640, 1269, "Calendar selector for finding a performance"),
-          image("/images/work/music/asset-24.webp", 635, 1268, "Ticket summary and purchase flow"),
-          image("/images/work/music/asset-25.webp", 637, 1267, "Mobile menu with season and ticket links"),
+        layout: "mobile-website",
+        rows: [
+          [
+            embed("https://player.vimeo.com/video/1005000770", "A Turbulent World mobile website walkthrough"),
+          ],
+          [
+            image("/images/work/music/asset-14.webp", 632, 1260, "Mobile homepage and trailer preview"),
+            image("/images/work/music/asset-15.webp", 637, 1260, "Mobile page introducing Warren Maxwell"),
+            image("/images/work/music/asset-16.webp", 636, 1265, "Seasonal plays listing on a phone"),
+          ],
+          [
+            image("/images/work/music/asset-17.webp", 634, 1264, "Mobile performance information and ticket selection"),
+            image("/images/work/music/asset-18.webp", 633, 1264, "Red Moon performance page"),
+            image("/images/work/music/asset-19.webp", 634, 1268, "Mobile ticket option and purchase screens"),
+          ],
+          [
+            image("/images/work/music/asset-20.webp", 633, 1259, "Another view of the ticketing flow"),
+            image("/images/work/music/asset-21.webp", 637, 1266, "Wipe the Slate Clean performance page"),
+            image("/images/work/music/asset-22.webp", 638, 1269, "A Feathered Dream performance page"),
+          ],
+          [
+            image("/images/work/music/asset-23.webp", 640, 1269, "Calendar selector for finding a performance"),
+            image("/images/work/music/asset-24.webp", 635, 1268, "Ticket summary and purchase flow"),
+            image("/images/work/music/asset-25.webp", 637, 1267, "Mobile menu with season and ticket links"),
+          ],
         ],
       },
     ],
