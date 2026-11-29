@@ -7,14 +7,21 @@ export const caseStudyMedia = {
     sections: [
       {
         title: "Interface design",
-        items: [
-          image("/images/work/news-web/asset-01.webp", 1800, 1094, "Desktop homepage with breaking news and the latest articles"),
-          image("/images/work/news-web/asset-02.webp", 1800, 1093, "Desktop regional news view with an interactive map of New Zealand"),
-          image("/images/work/news-web/asset-03.webp", 1800, 1094, "Desktop page for managing followed news topics"),
-          image("/images/work/news-web/asset-04.webp", 1800, 1095, "Desktop article category page featuring environmental news"),
-          image("/images/work/news-web/asset-05.webp", 646, 1278, "Mobile homepage on a phone"),
-          image("/images/work/news-web/asset-06.webp", 656, 1288, "Mobile regional news map"),
-          image("/images/work/news-web/asset-07.webp", 653, 1280, "Mobile article category page with stacked article cards"),
+        layout: "interface",
+        rows: [
+          [
+            image("/images/work/news-web/asset-01.webp", 1800, 1094, "Desktop homepage with breaking news and the latest articles"),
+            image("/images/work/news-web/asset-02.webp", 1800, 1093, "Desktop regional news view with an interactive map of New Zealand"),
+          ],
+          [
+            image("/images/work/news-web/asset-03.webp", 1800, 1094, "Desktop page for managing followed news topics"),
+            image("/images/work/news-web/asset-04.webp", 1800, 1095, "Desktop article category page featuring environmental news"),
+          ],
+          [
+            image("/images/work/news-web/asset-05.webp", 646, 1278, "Mobile homepage on a phone"),
+            image("/images/work/news-web/asset-06.webp", 656, 1288, "Mobile regional news map"),
+            image("/images/work/news-web/asset-07.webp", 653, 1280, "Mobile article category page with stacked article cards"),
+          ],
         ],
       },
       {

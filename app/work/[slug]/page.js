@@ -55,7 +55,7 @@ function ProjectMedia({ section }) {
   const brochure = section.layout === "brochure";
 
   return (
-    <section className={brochure ? "project-media project-brochure" : "project-media"}>
+    <section className={section.layout ? `project-media project-${section.layout}` : "project-media"}>
       <h2>{section.title}</h2>
       {section.preview && <ProjectMediaItem item={section.preview} linkToImage />}
       {section.rows
