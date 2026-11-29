@@ -15,7 +15,7 @@ export async function generateMetadata({ params }) {
 
   return {
     title: `${project.title} — Cao Yuting`,
-    description: project.caption ?? `${project.title}, from Cao Yuting’s motion and video portfolio.`,
+    description: project.caption,
   };
 }
 
@@ -48,13 +48,9 @@ export default async function ProjectPage({ params }) {
         <p>{project.discipline}</p>
       </header>
 
-      {project.video ? (
-        <div className="project-artwork"><ProjectEmbed item={project.video} /></div>
-      ) : (
-        <div className="study-image project-artwork" style={{ aspectRatio: project.artworkRatio }}>
-          <Image src={project.image} alt={project.alt} fill loading="eager" fetchPriority="high" />
-        </div>
-      )}
+      <div className="study-image project-artwork" style={{ aspectRatio: project.artworkRatio }}>
+        <Image src={project.image} alt={project.alt} fill loading="eager" fetchPriority="high" />
+      </div>
 
       {project.caption && (
         <section className="project-overview" aria-labelledby="project-overview-title">

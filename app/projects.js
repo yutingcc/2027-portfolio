@@ -1,11 +1,9 @@
 import { designProjects } from "./design-projects.js";
-import { videoProjects } from "./video-projects.js";
 import { zealandia } from "./zealandia.js";
 
 export const portfolioProjects = [
   zealandia,
   ...designProjects,
-  ...videoProjects,
 ];
 
 export const projects = [
