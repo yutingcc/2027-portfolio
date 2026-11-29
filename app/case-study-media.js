@@ -99,7 +99,6 @@ export const caseStudyMedia = {
       {
         title: "Project proposal",
         items: [
-          image("/images/work/penguin-web/cover.webp", 842, 594, "Illustrated East by West ferry with a penguin in the foreground"),
           image("/images/work/penguin-web/asset-02.webp", 1800, 1270, "Table of contents for the ferry service proposal"),
         ],
       },
