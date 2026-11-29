@@ -54,7 +54,7 @@ export default function Home() {
             <a className="study" href={`/work/${study.slug}/`} aria-labelledby={`${study.slug}-title`} key={study.slug}>
               <figure id={study.slug}>
                 <div className="study-image">
-                  <Image src={study.image} alt={study.alt} fill style={study.thumbnailFit ? { objectFit: study.thumbnailFit } : undefined} />
+                  <Image src={study.image} alt={study.alt} fill />
                 </div>
                 <figcaption>
                   <h3 id={`${study.slug}-title`}>{study.title}</h3>

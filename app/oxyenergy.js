@@ -21,7 +21,6 @@ export const oxyenergy = {
   image: hero.src,
   alt: hero.alt,
   artworkRatio: "2300 / 1145",
-  thumbnailFit: "contain",
   caption: "A unified packaging system and product brochure for a premium men’s supplement range.",
   detail: "The brochure introduces the Men’s Day & Night Nutrition Packs, five Premium Core Nutrition products, and the ELITE Sports Nutrition Kit. I designed the packaging and brochure and worked with a rendering colleague to create the product visuals.",
   tools: ["Photoshop", "Illustrator", "InDesign"],

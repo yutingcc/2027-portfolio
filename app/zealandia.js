@@ -17,7 +17,6 @@ export const zealandia = {
   image: cover.src,
   alt: cover.alt,
   artworkRatio: "16 / 9",
-  thumbnailFit: "contain",
   caption: "A rebranding proposal for Zealandia, a wildlife sanctuary in Wellington.",
   detail: "Our concept, Join the Play, treats the sanctuary as a stage and its native wildlife as the cast. The campaign uses theatrical lighting and a seasonal colour palette to invite locals and visitors to return throughout the year.",
   tools: ["Figma", "Illustrator", "Photoshop", "After Effects", "InDesign"],
