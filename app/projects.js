@@ -1,8 +1,10 @@
 import { designProjects } from "./design-projects.js";
+import { oxyenergy } from "./oxyenergy.js";
 import { zealandia } from "./zealandia.js";
 
 export const portfolioProjects = [
   zealandia,
+  oxyenergy,
   ...designProjects,
 ];
 
