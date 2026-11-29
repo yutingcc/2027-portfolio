@@ -57,6 +57,7 @@ function ProjectMedia({ section }) {
   return (
     <section className={brochure ? "project-media project-brochure" : "project-media"}>
       <h2>{section.title}</h2>
+      {section.preview && <ProjectMediaItem item={section.preview} linkToImage />}
       {section.rows
         ? section.rows.map((row) => (
             <div className="project-media-row" key={row[0].src}>

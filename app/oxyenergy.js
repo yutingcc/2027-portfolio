@@ -39,6 +39,12 @@ export const oxyenergy = {
     {
       title: "Product brochure",
       layout: "brochure",
+      preview: {
+        src: "/images/work/oxyenergy/brochure-foldout.webp",
+        alt: "OXYENERGY six-panel accordion brochure mockup showing pages 1–6 on Side A and pages 7–12 on Side B",
+        width: 2600,
+        height: 1700,
+      },
       rows: [
         [brochurePage(1, "front cover")],
         [
