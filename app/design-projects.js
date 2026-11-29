@@ -59,8 +59,6 @@ const entries = [
     discipline: "Exhibition visual identity",
     image: "/images/work/dunhuang-dance/cover.webp",
     alt: "Dunhuang Dance exhibition website shown on a laptop beside two page layouts",
-    detailImage: "/images/work/dunhuang-dance/visual-guidelines-1.webp",
-    detailAlt: "Four illustrated Dunhuang dancers alongside the murals and colour palettes that inspired them",
     caption: "A mural-inspired visual identity for an exhibition on Dunhuang dance.",
     detail: "Drawing on the dancers, costumes, and flowing ribbons in the Mogao Caves murals, I developed a visual system for a Dunhuang dance exhibition. Illustrated dancers, distinct colour palettes, and bilingual typography connect the website and interactive applet with the proposed exhibition space, holographic projection, brochure, and merchandise.",
     tools: ["Photoshop", "Procreate", "Illustrator", "Figma"],

@@ -227,7 +227,7 @@ export const caseStudyMedia = {
     ],
   },
   "screen": {
-    coverRatio: "2300 / 1294",
+    coverRatio: "2200 / 1054",
     sections: [
       {
         title: "Visual guidelines",
@@ -252,8 +252,9 @@ export const caseStudyMedia = {
         ],
       },
       {
-        title: "Holographic projection",
+        title: "Holographic projection (idea mock up)",
         items: [
+          image("/images/work/dunhuang-dance/visual-guidelines-1.webp", 2300, 1294, "Four illustrated Dunhuang dancers alongside the murals and colour palettes that inspired them"),
           image("/images/work/dunhuang-dance/holographic-projection-1.webp", 2300, 1726, "Illuminated dancer inside the holographic projection prototype"),
           image("/images/work/dunhuang-dance/holographic-projection-2.webp", 2300, 1726, "Viewer using a phone beside the holographic projection display"),
         ],

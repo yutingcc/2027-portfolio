@@ -83,7 +83,7 @@ export default async function ProjectPage({ params }) {
       </header>
 
       <div className="study-image project-artwork" style={{ aspectRatio: project.artworkRatio }}>
-        <Image src={project.detailImage ?? project.image} alt={project.detailAlt ?? project.alt} fill loading="eager" fetchPriority="high" />
+        <Image src={project.detailImage ?? project.image} alt={project.alt} fill loading="eager" fetchPriority="high" />
       </div>
 
       {(project.caption || project.detail) && (
