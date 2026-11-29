@@ -64,16 +64,21 @@ export const caseStudyMedia = {
       },
       {
         title: "Desktop and mobile layouts",
-        items: [
-          image("/images/work/aai/asset-03.webp", 1800, 1043, "Clearwater View Point project introduction"),
-          image("/images/work/aai/asset-04.webp", 1800, 1041, "Aurora Australis studio identity and image-led layout"),
-          image("/images/work/aai/asset-05.webp", 1800, 1042, "Roland Road project introduction with dark kitchen photography"),
-          image("/images/work/aai/asset-06.webp", 1800, 1046, "Roland Road image gallery and project information"),
-          image("/images/work/aai/asset-07.webp", 1800, 1048, "Desktop portfolio overview with two architecture projects"),
-          image("/images/work/aai/asset-08.webp", 1290, 2796, "Mobile homepage with the studio headline"),
-          image("/images/work/aai/asset-09.webp", 1290, 2796, "Mobile Roland Road project page"),
-          image("/images/work/aai/asset-10.webp", 1290, 2796, "Mobile project photo gallery"),
-          image("/images/work/aai/asset-11.webp", 1290, 2796, "Mobile Clearwater View Point project page"),
+        layout: "responsive-layouts",
+        rows: [
+          [image("/images/work/aai/asset-03.webp", 1800, 1043, "Clearwater View Point project introduction")],
+          [image("/images/work/aai/asset-04.webp", 1800, 1041, "Aurora Australis studio identity and image-led layout")],
+          [image("/images/work/aai/asset-05.webp", 1800, 1042, "Roland Road project introduction with dark kitchen photography")],
+          [image("/images/work/aai/asset-06.webp", 1800, 1046, "Roland Road image gallery and project information")],
+          [image("/images/work/aai/asset-07.webp", 1800, 1048, "Desktop portfolio overview with two architecture projects")],
+          [
+            image("/images/work/aai/asset-08.webp", 1290, 2796, "Mobile homepage with the studio headline"),
+            image("/images/work/aai/asset-09.webp", 1290, 2796, "Mobile Roland Road project page"),
+          ],
+          [
+            image("/images/work/aai/asset-10.webp", 1290, 2796, "Mobile project photo gallery"),
+            image("/images/work/aai/asset-11.webp", 1290, 2796, "Mobile Clearwater View Point project page"),
+          ],
         ],
       },
     ],

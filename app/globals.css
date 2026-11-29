@@ -162,7 +162,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
   gap: 1rem;
 }
 .project-brochure .project-media-row { gap: .375rem; }
-:is(.project-interface, .project-mobile-website) .project-media-row { gap: clamp(.375rem, 1.3vw, 1rem); }
+:is(.project-interface, .project-mobile-website, .project-responsive-layouts) .project-media-row { gap: clamp(.375rem, 1.3vw, 1rem); }
 .project-interface .project-media-row:last-child { margin-top: .75rem; }
 .project-brochure .project-media-row > a { display: block; min-width: 0; }
 .project-brochure .project-media-row > a:only-child {
@@ -189,7 +189,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
   .profile li, .contact-details div { padding-block: .375rem; }
   .study-grid { grid-template-columns: 1fr; gap: 2rem; }
   .project-overview { grid-template-columns: 1fr; }
-  .project-media:not(.project-brochure, .project-interface, .project-mobile-website) .project-media-row { grid-auto-flow: row; }
+  .project-media:not(.project-brochure, .project-interface, .project-mobile-website, .project-responsive-layouts) .project-media-row { grid-auto-flow: row; }
   .project-brochure .project-media-row > a:only-child { width: min(100%, 26rem); }
 }
 @media (prefers-reduced-motion: reduce) {
