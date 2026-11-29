@@ -75,6 +75,8 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 }
 .study-image img { object-fit: cover; }
 #zealandia .study-image img { object-position: -35px center; }
+#screen .study-image { background: #e4ceac; }
+#screen .study-image img { object-fit: contain; }
 .profile {
   display: grid;
   grid-template-columns: minmax(0, 2fr) repeat(2, minmax(0, 1fr));

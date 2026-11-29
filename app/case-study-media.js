@@ -227,20 +227,50 @@ export const caseStudyMedia = {
     ],
   },
   "screen": {
-    coverRatio: "3 / 2",
+    coverRatio: "2300 / 1294",
     sections: [
       {
-        title: "Animation",
+        title: "Visual guidelines",
         items: [
-          embed("https://player.vimeo.com/video/1005054779", "Water Sprinkling Festival animation"),
+          image("/images/work/dunhuang-dance/visual-guidelines-2.webp", 2300, 1294, "Applet design studies with mural crops and bilingual titles on a dark background"),
+          image("/images/work/dunhuang-dance/visual-guidelines-3.webp", 2300, 1294, "Six interface studies for the exhibition applet"),
+          image("/images/work/dunhuang-dance/visual-guidelines-4.webp", 2300, 1294, "English and Chinese display type and body type for the exhibition"),
         ],
       },
       {
-        title: "Graphic design",
+        title: "Website",
         items: [
-          image("/images/work/screen/asset-02.webp", 1800, 2546, "Water Sprinkling Festival illustration with lanterns, a peacock, and splashing water"),
-          image("/images/work/screen/asset-03.webp", 1800, 1582, "Festival artwork shown as a standing printed mockup"),
-          image("/images/work/screen/asset-04.webp", 1800, 1475, "Festival graphic shown in a hand-held printed mockup"),
+          image("/images/work/dunhuang-dance/website-1.webp", 2300, 1104, "Exhibition landing page and DanceFusion Hub homepage shown beside a laptop"),
+          image("/images/work/dunhuang-dance/website-2.webp", 2300, 1104, "Exhibition articles, event listings, and shop pages on the DanceFusion Hub site"),
+        ],
+      },
+      {
+        title: "Exhibition space",
+        items: [
+          image("/images/work/dunhuang-dance/exhibition-space-1.webp", 2300, 1294, "Exhibition concept with a visitor kiosk and a projected dancer against a mural"),
+          image("/images/work/dunhuang-dance/exhibition-space-2.webp", 2300, 1294, "Visitors approaching an interactive exhibition kiosk in front of a mural"),
+        ],
+      },
+      {
+        title: "Holographic projection",
+        items: [
+          image("/images/work/dunhuang-dance/holographic-projection-1.webp", 2300, 1726, "Illuminated dancer inside the holographic projection prototype"),
+          image("/images/work/dunhuang-dance/holographic-projection-2.webp", 2300, 1726, "Viewer using a phone beside the holographic projection display"),
+        ],
+      },
+      {
+        title: "Exhibition brochure",
+        rows: [
+          [
+            image("/images/work/dunhuang-dance/brochure-1.webp", 2300, 1600, "Outside panels of the folded exhibition brochure with a Feitian dancer on the cover"),
+            image("/images/work/dunhuang-dance/brochure-2.webp", 2300, 1600, "Inside panels of the exhibition brochure with mural details and dancer illustrations"),
+          ],
+        ],
+      },
+      {
+        title: "Cultural merchandise",
+        items: [
+          image("/images/work/dunhuang-dance/cultural-products-1.webp", 2300, 1534, "Dunhuang Dance merchandise featuring the exhibition illustrations on bags, a phone case, and other everyday items"),
         ],
       },
     ],
