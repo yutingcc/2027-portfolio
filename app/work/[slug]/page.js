@@ -14,7 +14,7 @@ export async function generateMetadata({ params }) {
   if (!project) return {};
 
   return {
-    title: `${project.title} — Cao Yuting`,
+    title: `${project.title} — Yuting Cao`,
     description: project.caption ?? [project.detail].flat()[0],
   };
 }

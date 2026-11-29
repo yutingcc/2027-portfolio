@@ -6,7 +6,7 @@ export default function Home() {
     <article className="frame">
       <div className="intro-screen">
         <header className="site-header">
-          <a href="/" className="wordmark">Cao Yuting</a>
+          <a href="/" className="wordmark">Yuting Cao</a>
           <p className="portfolio-subtitle">Portfolio</p>
         </header>
         <section className="profile" id="about" aria-labelledby="about-title">
