@@ -12,7 +12,7 @@ function brochurePage(number, topic) {
   };
 }
 
-const hero = productRender("hero", "OXYENERGY shopping bag, gift box, and contrasting AM and PM cartons and sachets");
+const hero = productRender("range", "Complete OXYENERGY range with the Core Nutrition bottles, AM and PM packs, and ELITE kit");
 
 export const oxyenergy = {
   slug: "oxyenergy",
@@ -31,7 +31,7 @@ export const oxyenergy = {
     {
       title: "Product packaging",
       rows: [
-        [productRender("range", "Complete OXYENERGY range with the Core Nutrition bottles, AM and PM packs, and ELITE kit")],
+        [productRender("hero", "OXYENERGY shopping bag, gift box, and contrasting AM and PM cartons and sachets")],
         [
           productRender("core", "Five Premium Core Nutrition bottles with coordinating black-and-gold cartons"),
           productRender("elite", "ELITE Sports Nutrition Kit with individual black sachets and a wrapped protein bar"),
