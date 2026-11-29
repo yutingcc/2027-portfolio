@@ -25,12 +25,12 @@ export const zealandia = {
       title: "Motion logo",
       items: [
         { type: "video", title: "Zealandia logo animation", src: "https://player.vimeo.com/video/1004810702" },
-        slide(2, "Proposal contents covering the brand narrative, visual system, and design applications"),
       ],
     },
     {
       title: "Brand narrative",
       items: [
+        slide(2, "Proposal contents covering the brand narrative, visual system, and design applications"),
         slide(3, "Introduction to Zealandia over a photograph of the sanctuary's native forest"),
         slide(4, "Target audiences for the campaign, including Wellington residents and tourists"),
         slide(5, "Comparison of the needs and barriers of local residents and tourists"),
