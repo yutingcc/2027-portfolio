@@ -35,6 +35,7 @@ const entries = [
     slug: "penguin-web",
     title: "East by West Ferry Service Design",
     discipline: "Service & experience design",
+    detailImage: "/images/work/penguin-web/asset-01.webp",
     alt: "Illustrated East by West ferry with a penguin in the foreground",
     caption: "A redesigned ferry and island experience for families visiting Matiu/Somes Island.",
     detail: "The proposal follows families from buying tickets to exploring the island and collecting rewards. A penguin character ties together the ticket machine, souvenir tickets, posters, and the Penguin Adventure app.",
