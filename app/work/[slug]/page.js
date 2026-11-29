@@ -72,6 +72,7 @@ export default async function ProjectPage({ params }) {
   const { slug } = await params;
   const project = projects.find((item) => item.slug === slug);
   if (!project) notFound();
+  const summary = project.overviewSummary ?? project.caption;
 
   return (
     <article className="frame project-detail">
@@ -85,11 +86,11 @@ export default async function ProjectPage({ params }) {
         <Image src={project.image} alt={project.alt} fill loading="eager" fetchPriority="high" />
       </div>
 
-      {(project.caption || project.detail) && (
+      {(summary || project.detail) && (
         <section className="project-overview" aria-labelledby="project-overview-title">
           <h2 id="project-overview-title">Overview</h2>
           <div>
-            {project.caption && <p className="project-summary">{project.caption}</p>}
+            {summary && <p className="project-summary">{summary}</p>}
             {[project.detail].flat().filter(Boolean).map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
             {project.tools && <p className="project-tools">Tools · {project.tools.join(", ")}</p>}
             {project.links && (
