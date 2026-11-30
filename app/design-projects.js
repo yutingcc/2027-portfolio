@@ -12,15 +12,6 @@ const entries = [
     tools: ["Photoshop", "Procreate", "Illustrator", "Figma"],
   },
   {
-    slug: "news-web",
-    title: "Kiwi Insight News Website",
-    discipline: "UI/UX design",
-    alt: "Kiwi Insight news homepage on a laptop, with article cards and a breaking news column",
-    caption: "A news website for readers who want to keep up with what’s happening across Aotearoa New Zealand.",
-    detail: "Kiwi Insight pairs a national news feed with region-by-region browsing. The desktop and mobile prototypes use maps, icons, and clear article layouts to help readers discover relevant stories.",
-    tools: ["Figma", "Illustrator", "Photoshop"],
-  },
-  {
     slug: "music",
     title: "A Turbulent World",
     discipline: "Season branding",
@@ -60,6 +51,15 @@ const entries = [
     caption: "An illustrated brochure introducing the boats of Wuzhen.",
     detail: "The brochure uses typography, maps, and illustrations to explain the boats while capturing the architecture and waterways that shape life in Wuzhen.",
     tools: ["Photoshop", "Illustrator", "InDesign", "Procreate"],
+  },
+  {
+    slug: "news-web",
+    title: "Kiwi Insight News Website",
+    discipline: "UI/UX design",
+    alt: "Kiwi Insight news homepage on a laptop, with article cards and a breaking news column",
+    caption: "A news website for readers who want to keep up with what’s happening across Aotearoa New Zealand.",
+    detail: "Kiwi Insight pairs a national news feed with region-by-region browsing. The desktop and mobile prototypes use maps, icons, and clear article layouts to help readers discover relevant stories.",
+    tools: ["Figma", "Illustrator", "Photoshop"],
   },
   {
     slug: "archi",
