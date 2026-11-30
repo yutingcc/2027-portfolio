@@ -242,6 +242,7 @@ export const caseStudyMedia = {
         items: [
           image("/images/work/dunhuang-dance/website-1.webp", 2300, 1104, "Exhibition landing page and DanceFusion Hub homepage shown beside a laptop"),
           image("/images/work/dunhuang-dance/website-2.webp", 2300, 1104, "Exhibition articles, event listings, and shop pages on the DanceFusion Hub site"),
+          embed("https://player.vimeo.com/video/1251205830", "Dunhuang Dance website video"),
         ],
       },
       {
