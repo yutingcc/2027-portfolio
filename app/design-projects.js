@@ -44,15 +44,6 @@ const entries = [
     tools: ["Figma", "Illustrator", "Photoshop"],
   },
   {
-    slug: "brochure",
-    title: "Wuzhen Brochure Design",
-    discipline: "Illustration & editorial design",
-    alt: "Boats in Wuzhen brochure cover with colourful illustrations of buildings and waterways",
-    caption: "An illustrated brochure introducing the boats of Wuzhen.",
-    detail: "The brochure uses typography, maps, and illustrations to explain the boats while capturing the architecture and waterways that shape life in Wuzhen.",
-    tools: ["Photoshop", "Illustrator", "InDesign", "Procreate"],
-  },
-  {
     slug: "news-web",
     title: "Kiwi Insight News Website",
     discipline: "UI/UX design",
@@ -69,6 +60,15 @@ const entries = [
     caption: "A graphic and motion study of the Centre Pompidou-Metz in France.",
     detail: "The work interprets the museum through its structure, location, and history. Its distinctive woven roof, openness, and sense of movement inform the graphic compositions and animation.",
     tools: ["Photoshop", "After Effects", "SketchUp"],
+  },
+  {
+    slug: "brochure",
+    title: "Wuzhen Brochure Design",
+    discipline: "Illustration & editorial design",
+    alt: "Boats in Wuzhen brochure cover with colourful illustrations of buildings and waterways",
+    caption: "An illustrated brochure introducing the boats of Wuzhen.",
+    detail: "The brochure uses typography, maps, and illustrations to explain the boats while capturing the architecture and waterways that shape life in Wuzhen.",
+    tools: ["Photoshop", "Illustrator", "InDesign", "Procreate"],
   },
   {
     slug: "dunhuang-web",
