@@ -252,14 +252,6 @@ export const caseStudyMedia = {
         ],
       },
       {
-        title: "Holographic projection (idea mock up)",
-        items: [
-          image("/images/work/dunhuang-dance/visual-guidelines-1.webp", 2300, 1294, "Four illustrated Dunhuang dancers alongside the murals and colour palettes that inspired them"),
-          image("/images/work/dunhuang-dance/holographic-projection-1.webp", 2300, 1726, "Illuminated dancer inside the holographic projection prototype"),
-          image("/images/work/dunhuang-dance/holographic-projection-2.webp", 2300, 1726, "Viewer using a phone beside the holographic projection display"),
-        ],
-      },
-      {
         title: "Exhibition brochure",
         rows: [
           [
@@ -272,6 +264,14 @@ export const caseStudyMedia = {
         title: "Cultural merchandise",
         items: [
           image("/images/work/dunhuang-dance/cultural-products-1.webp", 2300, 1534, "Dunhuang Dance merchandise featuring the exhibition illustrations on bags, a phone case, and other everyday items"),
+        ],
+      },
+      {
+        title: "Holographic projection (idea mock up)",
+        items: [
+          image("/images/work/dunhuang-dance/visual-guidelines-1.webp", 2300, 1294, "Four illustrated Dunhuang dancers alongside the murals and colour palettes that inspired them"),
+          image("/images/work/dunhuang-dance/holographic-projection-1.webp", 2300, 1726, "Illuminated dancer inside the holographic projection prototype"),
+          image("/images/work/dunhuang-dance/holographic-projection-2.webp", 2300, 1726, "Viewer using a phone beside the holographic projection display"),
         ],
       },
     ],
